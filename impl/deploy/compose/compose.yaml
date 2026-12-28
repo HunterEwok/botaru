@@ -16,7 +16,7 @@ x-farm: &farm
 
 services:
   store:
-    image: postgres:16-bookworm
+    image: postgres:19-bookworm
     restart: on-failure
     environment:
       POSTGRES_USER: botaru
